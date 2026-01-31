@@ -116,3 +116,4 @@ Detailed troubleshooting by component:
 Diagnostic scripts:
 - **[scripts/kafka-health-check.sh](scripts/kafka-health-check.sh)** - Cluster health summary
 - **[scripts/consumer-lag-check.sh](scripts/consumer-lag-check.sh)** - Consumer lag analysis
+- **[scripts/kafka-consumer-topology.sh](scripts/kafka-consumer-topology.sh)** - Topic-to-consumer-group mapping (JSON output for visualization)
